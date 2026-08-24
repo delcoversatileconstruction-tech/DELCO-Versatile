@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delco Versatile | Concrete & Masonry</title>
+<meta name="description" content="Delco Versatile provides residential concrete, sidewalks, steps, patios, repairs and masonry services throughout Delaware County and the Philadelphia area.">
+<style>
+:root{
+  --ink:#101820;
+  --blue:#1f6feb;
+  --blue2:#4ea1ff;
+  --paper:#f7f9fc;
+  --muted:#667085;
+  --line:#e5e7eb;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.2px}
+.logo{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--ink) 50%,var(--blue) 50%);display:grid;place-items:center;color:white;font-weight:900;font-size:19px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.navlinks{display:flex;gap:24px;font-weight:700;font-size:14px}
+.cta{display:inline-block;background:var(--blue);color:#fff;padding:13px 20px;border-radius:10px;font-weight:800}
+.hero{background:linear-gradient(90deg,rgba(16,24,32,.88),rgba(16,24,32,.48)),url('assets/IMG_0247.jpeg') center/cover;min-height:620px;color:white;display:flex;align-items:center}
+.hero-inner{max-width:760px;padding:84px 0}
+.kicker{font-size:13px;text-transform:uppercase;letter-spacing:2px;font-weight:900;color:#b9d7ff}
+h1{font-size:clamp(44px,7vw,78px);line-height:.98;margin:10px 0 24px;letter-spacing:-2px}
+.hero p{font-size:20px;max-width:680px;color:#eef4ff}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ghost{display:inline-block;border:1px solid rgba(255,255,255,.55);padding:12px 18px;border-radius:10px;font-weight:800}
+.trustbar{background:#0f1720;color:white;padding:18px 0}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center;font-weight:800;font-size:14px}
+section{padding:82px 0}
+.eyebrow{color:var(--blue);font-weight:900;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+h2{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:8px 0 18px;letter-spacing:-1px}
+.lead{font-size:18px;color:var(--muted);max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.card{border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff;box-shadow:0 8px 28px rgba(16,24,32,.05)}
+.card h3{margin:0 0 8px;font-size:21px}
+.card p{margin:0;color:var(--muted)}
+.about{background:var(--paper)}
+.aboutgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.about img{width:100%;border-radius:20px;box-shadow:0 18px 50px rgba(16,24,32,.15)}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px;font-weight:800}
+.checks div:before{content:"✓";color:var(--blue);margin-right:8px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.gallery img{width:100%;height:290px;object-fit:cover;border-radius:14px}
+.gallery img.tall{height:594px;grid-row:span 2}
+.banner{background:linear-gradient(135deg,var(--ink),#1c2b39);color:#fff;border-radius:24px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.banner h2{margin:0;font-size:38px}
+.banner p{margin:8px 0 0;color:#d7e3f3}
+footer{background:#0d131a;color:#d6dde7;padding:46px 0 30px}
+.footergrid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:30px}
+footer h4{color:#fff;margin-top:0}
+.small{font-size:13px;color:#96a2b3}
+@media(max-width:820px){
+  .navlinks{display:none}
+  .hero{min-height:560px}
+  .trust{grid-template-columns:1fr 1fr}
+  .cards,.aboutgrid,.footergrid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery img,.gallery img.tall{height:260px;grid-row:auto}
+  .checks{grid-template-columns:1fr}
+  .banner{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:540px){
+  .brand img{height:48px !important;}
+  .gallery{grid-template-columns:1fr}
+  .gallery img,.gallery img.tall{height:250px}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><img src="assets/delco-versatile-logo.jpeg" alt="Delco Versatile Masonry Concrete Construction" style="height:64px;width:auto;display:block;border-radius:6px"></a>
+    <nav class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#work">Our Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div style="display:flex;gap:10px;align-items:center"><a href="tel:+12674650980" style="font-weight:800;font-size:14px">(267) 465-0980</a><a class="cta" href="#contact">Request a Quote</a></div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div class="kicker">Concrete • Masonry • Residential Improvements</div>
+    <h1>Built Right.<br>Finished Clean.</h1>
+    <p>Delco Versatile delivers dependable concrete and masonry work for homeowners, property managers and local partners throughout Delaware County and the Philadelphia area.</p>
+    <div class="hero-actions">
+      <a class="cta" href="#contact">Get a Free Estimate</a>
+      <a class="ghost" href="#work">View Our Work</a>
+    </div>
+  </div>
+</section>
+
+<div class="trustbar">
+  <div class="container trust">
+    <div>Residential Concrete</div>
+    <div>Steps & Walkways</div>
+    <div>Repairs & Resurfacing</div>
+    <div>Masonry Services</div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="container">
+    <div class="eyebrow">What We Do</div>
+    <h2>Concrete work for the jobs that matter.</h2>
+    <p class="lead">From small repairs to full residential installations, we focus on clean workmanship, practical solutions and a finished product you can feel confident about.</p>
+    <div class="cards">
+      <div class="card"><h3>Concrete Steps</h3><p>New steps, rebuilds, repairs, resurfacing and clean finished edges for safer, sharper entryways.</p></div>
+      <div class="card"><h3>Sidewalks & Walkways</h3><p>Removal, replacement, new pours and repairs for residential sidewalks, paths and access areas.</p></div>
+      <div class="card"><h3>Patios & Slabs</h3><p>Durable concrete surfaces for backyards, utility areas, pads and other residential applications.</p></div>
+      <div class="card"><h3>Concrete Repair</h3><p>Crack repair, damaged sections, resurfacing and restoration where replacement is not always necessary.</p></div>
+      <div class="card"><h3>Masonry</h3><p>Brick and masonry work, repairs and exterior improvements completed with attention to detail.</p></div>
+      <div class="card"><h3>Property Maintenance</h3><p>Versatile exterior improvement support for homeowners, landlords and property-management partners.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container aboutgrid">
+    <div>
+      <div class="eyebrow">About Us</div>
+      <h2>Local workmanship with a professional standard.</h2>
+      <p class="lead">Delco Versatile is a local concrete and masonry company built around dependable service, clear communication and quality work. We take pride in treating every property with care—from the first walkthrough through cleanup and final inspection.</p>
+      <p class="lead">Our team handles the everyday concrete needs homeowners and property professionals rely on: steps, sidewalks, walkways, slabs, repairs, resurfacing and masonry improvements. We believe good work should look clean, perform well and be completed with respect for the customer’s time and property.</p>
+      <div class="checks">
+        <div>Professional communication</div>
+        <div>Clean job-site practices</div>
+        <div>Residential & property work</div>
+        <div>Detail-focused finishing</div>
+      </div>
+    </div>
+    <img src="assets/IMG_0244.jpeg" alt="Finished concrete steps by Delco Versatile">
+  </div>
+</section>
+
+<section id="work">
+  <div class="container">
+    <div class="eyebrow">Recent Work</div>
+    <h2>See the finish for yourself.</h2>
+    <p class="lead">A selection of concrete projects completed by our team.</p>
+    <div class="gallery">
+      <img class="tall" src="assets/IMG_0241.jpeg" alt="Fresh residential sidewalk concrete">
+      <img src="assets/IMG_0247.jpeg" alt="Freshly poured residential concrete slab">
+      <img src="assets/IMG_0235.webp" alt="Finished concrete steps">
+      <img src="assets/IMG_0246.jpeg" alt="Resurfaced concrete patio area">
+      <img src="assets/IMG_0236.jpeg" alt="Finished concrete entry steps">
+      <img src="assets/IMG_0237.jpeg" alt="Finished concrete front steps">
+      <img src="assets/IMG_0234.jpeg" alt="Finished concrete walkway and steps">
+      <img src="assets/IMG_0244.jpeg" alt="Concrete step restoration">
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="banner">
+      <div>
+        <div class="eyebrow" style="color:#9ec7ff">Start Your Project</div>
+        <h2>Need concrete work done?</h2>
+        <p>Tell us what you need and we’ll help you plan the next step.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="cta" href="tel:+12674650980">Call (267) 465-0980</a><a class="ghost" href="mailto:Delcoversatileconstruction@gmail.com">Email Us</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footergrid">
+    <div>
+      <div class="brand"><img src="assets/delco-versatile-logo.jpeg" alt="Delco Versatile Masonry Concrete Construction" style="height:64px;width:auto;display:block;border-radius:6px"></div>
+      <p>Concrete, masonry and residential improvement services serving Delaware County and the Philadelphia area.</p>
+      <p><strong>Call:</strong> <a href="tel:+12674650980">(267) 465-0980</a><br><strong>Email:</strong> <a href="mailto:Delcoversatileconstruction@gmail.com">Delcoversatileconstruction@gmail.com</a></p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <p>Concrete Steps<br>Sidewalks<br>Walkways<br>Patios & Slabs<br>Concrete Repair<br>Masonry</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <p><a href="#about">About Us</a><br><a href="#work">Our Work</a><br><a href="#contact">Free Estimate</a></p>
+    </div>
+  </div>
+  <div class="container small" style="margin-top:30px;border-top:1px solid #263341;padding-top:18px">© 2026 Delco Versatile. All rights reserved.</div>
+</footer>
+</body>
+</html>
